@@ -1,8 +1,3 @@
----
-title: "How To Improve Problem-Solving Skills"
-date: 2026-12-02
-tags: [programming, problem-solving, cpp, career, leetcode]
----
 
 # How To Improve Problem-Solving Skills
 
