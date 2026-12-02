@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Alex 👋</h1>
-<p align="center"><b>C++ developer · I like low level coding and want to get into systems programming</b></p>
+<p align="center"><b>C++/Java developer · I like low level coding and want to get into systems programming</b></p>
 
 <p align="center">
 Welcome! I post content on how to become a <b>self-made dev</b>, together with learning resources and tips!
