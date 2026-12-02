@@ -1,4 +1,4 @@
-
+DISCLAIMER: This text was written by me and formatted and committed using Claude, but the text was me, a human in flesh and bones and coffee!
 # How To Improve Problem-Solving Skills
 
 > *"Everything is a skill and hence can be learned."* — I do need to find a quote from someone famous in order to make that statement really hang some bells, don't I?
